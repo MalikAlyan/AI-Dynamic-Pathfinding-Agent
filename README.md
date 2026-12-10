@@ -27,36 +27,20 @@ python main.py
 - Dynamic obstacle spawning with replanning
 - Real-time metrics: nodes visited, path cost, time (ms)
 
-## Student Info
-- Name: Alyan Riaz
-- Roll No: 24F-0783
-- Course: AI2002 - Artificial Intelligence
-- University: FAST NUCES
-```
+## Screenshots
+| A* | Greedy Best-First Search |
+|---|---|
+| ![A* best case](Astar_best_case.png) | ![GBFS best case](GBFS_best_case.png) |
+| ![A* worst case](Astar_worst_case.png) | ![GBFS worst case](GBFS_worst_case.png) |
 
-4. Scroll down, commit message:
-```
-Update README with setup instructions and project details
-```
-5. Click **"Commit changes"**
+## Project Structure
+| File | Responsibility |
+|---|---|
+| `grid.py` | Grid model, walls, start/goal nodes and dynamic obstacle spawning |
+| `algorithms.py` | A*, Greedy Best-First Search, heuristics and path reconstruction |
+| `metrics.py` | Nodes visited, path cost and execution time tracking |
+| `visualizer.py` | pygame rendering, buttons and mouse interaction |
+| `main.py` | Entry point: grid size input and launch |
 
----
-
-## Step 4: Verify Everything Looks Correct
-
-After all uploads, your repo should show:
-
-- ✅ 6 commits in the history
-- ✅ 6 files: `grid.py`, `algorithms.py`, `metrics.py`, `visualizer.py`, `main.py`, `README.md`
-- ✅ MIT License file
-- ✅ .gitignore file
-
-To check your commits: click the **"6 commits"** (or however many) link near the top of the repo — it should show each one separately with your messages.
-
----
-
-## Step 5: Copy Your Repo Link
-
-Your repo link will be:
-```
-https://github.com/MalikAlyan/AI-Dynamic-Pathfinding-Agent
+## Author
+Alyan Riaz, BS Computer Science, FAST-NUCES (Artificial Intelligence course project)
